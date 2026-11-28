@@ -6,6 +6,7 @@
 !_member.sql
 !_skills.sql
 !_status.sql
+!_member-status.sql
 !_database-privilege.sql
 !_populate-skills.sql
 !_populate-status.sql
