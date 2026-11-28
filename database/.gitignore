@@ -11,10 +11,10 @@
 !_database-privilege.sql
 
 # Table Population Scripts
+!_populate-role.sql
 !_populate-skills.sql
 !_populate-status.sql
 !_populate-database-privilege.sql
-!_populate-role.sql
 
 # Relationships
 !_member-status.sql
