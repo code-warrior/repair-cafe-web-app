@@ -10,6 +10,8 @@
 !_status.sql
 !_database-privilege.sql
 
+# Relationships
+!_member-status.sql
 !_member-role.sql
 # Table Population Scripts
 !_populate-member-role.sql
@@ -17,6 +19,3 @@
 !_populate-skills.sql
 !_populate-status.sql
 !_populate-database-privilege.sql
-
-# Relationships
-!_member-status.sql
