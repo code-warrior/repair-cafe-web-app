@@ -15,6 +15,10 @@ CREATE TABLE `member` (
 
   PRIMARY KEY (`id`),
 
+  CONSTRAINT check_first_name_not_empty CHECK (
+    CHAR_LENGTH(TRIM(first_name)) > 0
+  ),
+
   CONSTRAINT check_email_length CHECK (
     CHAR_LENGTH(email) >= 6 AND email LIKE '%@%._%'
   ),
@@ -22,7 +26,6 @@ CREATE TABLE `member` (
   CONSTRAINT check_phone_digits CHECK (
     phone REGEXP '^[0-9]+$'
   ),
-
   INDEX `idx_member_name` (`last_name`, `first_name`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
