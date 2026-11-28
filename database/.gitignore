@@ -10,7 +10,9 @@
 !_status.sql
 !_database-privilege.sql
 
+!_member-role.sql
 # Table Population Scripts
+!_populate-member-role.sql
 !_populate-role.sql
 !_populate-skills.sql
 !_populate-status.sql
