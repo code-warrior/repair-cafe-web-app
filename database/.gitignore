@@ -1,6 +1,7 @@
 *
 
 !.gitignore
+!mysql-commands.md
 !_variables.sql
 
 # Entity Sets
@@ -13,6 +14,7 @@
 # Relationships
 !_member-status.sql
 !_member-role.sql
+
 # Table Population Scripts
 !_populate-member-role.sql
 !_populate-role.sql
