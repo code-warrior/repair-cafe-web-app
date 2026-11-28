@@ -1,15 +1,20 @@
 *
 
 !.gitignore
-
 !_variables.sql
+
+# Entity Sets
 !_member.sql
 !_role.sql
 !_skills.sql
 !_status.sql
-!_member-status.sql
 !_database-privilege.sql
+
+# Table Population Scripts
 !_populate-skills.sql
 !_populate-status.sql
 !_populate-database-privilege.sql
 !_populate-role.sql
+
+# Relationships
+!_member-status.sql
