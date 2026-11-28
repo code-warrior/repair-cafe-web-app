@@ -12,3 +12,4 @@
 !_populate-skills.sql
 !_populate-status.sql
 !_populate-database-privilege.sql
+!_populate-role.sql
