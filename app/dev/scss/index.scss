@@ -1,0 +1,16 @@
+@use 'variables' as *;
+@use 'sass:color';
+@use "sass:map";
+
+// sass scss/index.scss:css/style.css
+
+html {
+  font-weight: map.get(map.get($font, 'weight'), 'light');
+}
+
+body {
+  font-family: map.get($font-stacks, 'reading');
+  background-color: map.get(map.get($colors, 'background'), 'primary');
+  color: map.get(map.get($colors, 'reading-content'), 'primary');
+  margin: 0 auto;
+}
