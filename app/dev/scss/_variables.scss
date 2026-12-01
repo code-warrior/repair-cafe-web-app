@@ -1,0 +1,70 @@
+@use 'sass:math';
+
+///
+/// Map usage:
+///
+/// background-color: map.get(map.get($colors, 'background), 'primary');
+///
+
+$font--base-size: 1rem;
+
+///
+/// Colors
+///
+
+$colors: (
+  'background': (
+    primary: #fff,
+  ),
+  'reading-content': (
+    primary: #222
+  )
+);
+
+///
+/// Font-related styles, irrespective of page
+///
+$font-stacks: (
+  reading: ('Helvetica Neue', Helvetica, Arial, sans-serif),
+  forms: ('Courier New', Courier, monospace)
+);
+
+///
+/// Font Weights
+///
+$font: (
+  'weight': (
+    thin: 100,
+    extra-light: 200,
+    light: 300,
+    roman: 400,
+    medium: 500,
+    semi-bold: 600,
+    bold:  700,
+    extra-bold: 800
+  ),
+);
+
+///
+/// Headings
+///
+$headings: (
+  'font-size': (
+    h1: 2rem,
+    h2: 1.5srem,
+    h3: 1.17rem,
+    h4: 1.12rem,
+    h5: .83rem,
+    h6: .75rem
+  )
+);
+
+///
+/// Grid-related styles here, but not CSS Grid
+///
+$grid: (
+  column-width: 60px,
+  gutter-width: math.div(column-width, 3),
+  split-gutter-width: math.div(gutter-width, 2),
+  full-column-width: column-width + gutter-width
+);
