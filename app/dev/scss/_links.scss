@@ -1,0 +1,25 @@
+@use "sass:map";
+@use 'variables' as *;
+
+main {
+  a {
+    text-decoration: none;
+    transition: 250ms;
+
+    &:link {
+      border-bottom: 2px solid map.get(map.get($colors, 'links'), 'link');
+      border-radius: 4px;
+      padding: 2px 0
+    }
+
+    &:visited {
+      border-bottom: 2px solid map.get(map.get($colors, 'links'), 'link');
+      border-radius: 4px;
+      padding: 2px 0
+    }
+
+    &:hover {
+      background-color: map.get(map.get($colors, 'links'), 'link');
+    }
+  }
+}
