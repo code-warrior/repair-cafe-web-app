@@ -7,17 +7,23 @@
 ///
 
 $font--base-size: 1rem;
+$primary-color: pink;
 
 ///
 /// Colors
 ///
-
 $colors: (
   'background': (
     primary: #fff,
   ),
   'reading-content': (
     primary: #222
+  ),
+  'links': (
+    link: $primary-color,
+    visited: $primary-color
+  )
+);
   )
 );
 
