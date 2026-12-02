@@ -1,0 +1,19 @@
+{
+  "name": "repair-cafe-web-app",
+  "version": "0.0.1",
+  "description": "A LAMP-based web app tailored to the specific needs of repair cafés. Use this to register volunteers and guests for repair events; tally volunteer and guest attendance; and, log repair procedures — iFixit-style — for the public.",
+  "homepage": "https://github.com/code-warrior/repair-cafe-web-app#readme",
+  "bugs": {
+    "url": "https://github.com/code-warrior/repair-cafe-web-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/code-warrior/repair-cafe-web-app.git"
+  },
+  "license": "OSL-3.0",
+  "author": "Roy Vanegas",
+  "main": "gulpfile.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
