@@ -13,3 +13,7 @@ const { src, dest, watch, series, } = require(`gulp`),
 
 let CSSCompression = `expanded`,
     sourceMaps = false;
+
+async function setCSSStyleToCompressed () {
+    CSSCompression = `compressed`;
+}
