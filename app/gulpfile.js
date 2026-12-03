@@ -1,0 +1,15 @@
+const { src, dest, watch, series, } = require(`gulp`),
+    sass = require(`gulp-sass`)(require(`sass`)),
+    browserSync = require(`browser-sync`),
+    reload = browserSync.reload,
+    CSSCompressor = require(`gulp-clean-css`),
+    PHP = require(`gulp-connect-php`),
+    paths = {
+        SCSS: `src/scss/**/*.scss`,
+        PHP: `public/**/*.php`,
+        TEMP_FOLDER: `temp`,
+        CSS: `public/css`
+    };
+
+let CSSCompression = `expanded`,
+    sourceMaps = false;
