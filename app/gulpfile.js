@@ -37,5 +37,22 @@ let compressCSS = () => {
         .pipe(dest(paths.CSS));
 };
 
+let serve = () => {
+    PHP.server({
+        base: `public`,
+        hostname: `127.0.0.1`,
+        port: 8000,
+        keepalive: true
+    }); browserSync({
+        proxy: `127.0.0.1:8000`,
+        notify: true,
+        reloadDelay: 20
+    });
+
+    watch(paths.PHP).on(`change`, reload);
+    watch(paths.SCSS, compileCSS).on(`change`, reload);
+};
+
 exports.compileCSS = compileCSS;
 exports.compressCSS = compressCSS;
+exports.serve = series(compileCSS, serve);
