@@ -17,3 +17,8 @@ let CSSCompression = `expanded`,
 async function setCSSStyleToCompressed () {
     CSSCompression = `compressed`;
 }
+
+async function setSassSourceMaps () {
+    sourceMaps = true;
+}
+
