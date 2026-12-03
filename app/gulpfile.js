@@ -55,4 +55,7 @@ let serve = () => {
 
 exports.compileCSS = compileCSS;
 exports.compressCSS = compressCSS;
+
+// Development track
+exports.buildCSSForDev = series(compileCSS, compressCSS);
 exports.serve = series(compileCSS, serve);
