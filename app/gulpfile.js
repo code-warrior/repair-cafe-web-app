@@ -31,4 +31,11 @@ let compileCSS = () => {
         .pipe(dest(paths.CSS, { sourcemaps: `.` }));
 };
 
+let compressCSS = () => {
+    return src(`${paths.CSS}/*.css`)
+        .pipe(CSSCompressor())
+        .pipe(dest(paths.CSS));
+};
+
 exports.compileCSS = compileCSS;
+exports.compressCSS = compressCSS;
