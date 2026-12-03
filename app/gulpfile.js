@@ -22,3 +22,13 @@ async function setSassSourceMaps () {
     sourceMaps = true;
 }
 
+let compileCSS = () => {
+    return src(paths.SCSS, { sourcemaps: sourceMaps })
+        .pipe(sass.sync({
+            style: CSSCompression,
+            precision: 10
+        }).on(`error`, sass.logError))
+        .pipe(dest(paths.CSS, { sourcemaps: `.` }));
+};
+
+exports.compileCSS = compileCSS;
