@@ -59,3 +59,11 @@ exports.compressCSS = compressCSS;
 // Development track
 exports.buildCSSForDev = series(compileCSS, compressCSS);
 exports.serve = series(compileCSS, serve);
+
+// Production track
+exports.buildCSSForProd = series(
+    setSassSourceMaps,
+    compileCSS,
+    setCSSStyleToCompressed,
+    compressCSS
+);
