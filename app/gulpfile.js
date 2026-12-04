@@ -46,7 +46,15 @@ let serve = () => {
     watch(paths.SCSS, compileCSS).on(`change`, reload);
 };
 
+let clean = async () => {
+    const { deleteAsync } = await import(`del`);
+    const foldersToDelete = await deleteAsync([paths.CSS, paths.TEMP_FOLDER]);
+
+    console.log(`The following directories were deleted:`, foldersToDelete);
+}
+
 exports.compileCSS = compileCSS;
+exports.clean = clean;
 
 // Development track
 exports.buildCSSForDev = compileCSS;
