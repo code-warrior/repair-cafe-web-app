@@ -54,7 +54,7 @@ exports.serve = series(compileCSS, serve);
 
 // Production track
 exports.buildCSSForProd = series(
-    compileCSS,
-    setCSSStyleToCompressed,
     enableSassSourceMaps,
+    enableCSSCompression,
+    compileCSS
 );
