@@ -13,11 +13,11 @@ const { src, dest, watch, series, } = require(`gulp`),
 let CSSCompression = `expanded`,
     sourceMaps = false;
 
-async function setCSSStyleToCompressed () {
+async function enableCSSCompression () {
     CSSCompression = `compressed`;
 }
 
-async function setSassSourceMaps () {
+async function enableSassSourceMaps () {
     sourceMaps = true;
 }
 
@@ -54,7 +54,7 @@ exports.serve = series(compileCSS, serve);
 
 // Production track
 exports.buildCSSForProd = series(
-    setSassSourceMaps,
     compileCSS,
     setCSSStyleToCompressed,
+    enableSassSourceMaps,
 );
