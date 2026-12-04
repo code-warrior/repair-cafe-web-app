@@ -7,6 +7,7 @@ const { src, dest, watch, series, } = require(`gulp`),
         SCSS: `src/scss/**/*.scss`,
         CSS: `public/css`,
         PHP: `public/**/*.php`,
+        PHP_INCLUDES: `includes/**/*.php`,
         TEMP_FOLDER: `temp`
     };
 
@@ -42,7 +43,7 @@ let serve = () => {
         reloadDelay: 20
     });
 
-    watch(paths.PHP).on(`change`, reload);
+    watch([paths.PHP, paths.PHP_INCLUDES]).on(`change`, reload);
     watch(paths.SCSS, compileCSS).on(`change`, reload);
 };
 
