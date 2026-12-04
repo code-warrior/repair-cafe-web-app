@@ -16,19 +16,27 @@ App currently hosted at [https://web-app.repair-cafe.nyc](https://web-app.repair
 * No web tracking or spying
 
 ---
+
 ## Requirements
 
-### MySQL
+### Production
+
+#### MySQL
 
 MySQL 8.x or above
 
-### PHP
+#### PHP
 
 PHP 8.2.35, 8.3.36, 8.4.27, 8.5.12, or above, because of the `php2shell` vulnerability that allows for unauthorized critical Remote Code Execution (RCE).
 
 ---
 
-## Set Up
+### Development
+
+In addition to production-level requirements, the following is need for local development
+
+* Node (`v24.12.0`)
+* Gulp (`v5.0.1`)
 
 ---
 
