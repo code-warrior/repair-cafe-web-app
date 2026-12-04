@@ -2,7 +2,6 @@ const { src, dest, watch, series, } = require(`gulp`),
     sass = require(`gulp-sass`)(require(`sass`)),
     browserSync = require(`browser-sync`),
     reload = browserSync.reload,
-    CSSCompressor = require(`gulp-clean-css`),
     PHP = require(`gulp-connect-php`),
     paths = {
         SCSS: `src/scss/**/*.scss`,
@@ -31,12 +30,6 @@ let compileCSS = () => {
         .pipe(dest(paths.CSS, { sourcemaps: `.` }));
 };
 
-let compressCSS = () => {
-    return src(`${paths.CSS}/*.css`)
-        .pipe(CSSCompressor())
-        .pipe(dest(paths.CSS));
-};
-
 let serve = () => {
     PHP.server({
         base: `public`,
@@ -54,10 +47,9 @@ let serve = () => {
 };
 
 exports.compileCSS = compileCSS;
-exports.compressCSS = compressCSS;
 
 // Development track
-exports.buildCSSForDev = series(compileCSS, compressCSS);
+exports.buildCSSForDev = compileCSS;
 exports.serve = series(compileCSS, serve);
 
 // Production track
@@ -65,5 +57,4 @@ exports.buildCSSForProd = series(
     setSassSourceMaps,
     compileCSS,
     setCSSStyleToCompressed,
-    compressCSS
 );
