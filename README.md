@@ -11,9 +11,10 @@ App currently hosted at [https://web-app.repair-cafe.nyc](https://web-app.repair
 ## Features
 
 * Volunteer registration and attendance
-* Item tracking and repair history, including links to external resources
 * Guest registration and attendance
+* Item tracking and repair history, including links to external resources
 * No web tracking or spying
+* Aggregated, public-facing repair data for anyone to search
 
 ---
 
