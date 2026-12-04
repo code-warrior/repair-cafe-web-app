@@ -5,9 +5,9 @@ const { src, dest, watch, series, } = require(`gulp`),
     PHP = require(`gulp-connect-php`),
     paths = {
         SCSS: `src/scss/**/*.scss`,
+        CSS: `public/css`,
         PHP: `public/**/*.php`,
-        TEMP_FOLDER: `temp`,
-        CSS: `public/css`
+        TEMP_FOLDER: `temp`
     };
 
 let CSSCompression = `expanded`,
