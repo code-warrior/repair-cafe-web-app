@@ -1,4 +1,4 @@
--- Session variable
+-- Session variables
 
 -- Database access levels
 SET @app_read="app_read";
