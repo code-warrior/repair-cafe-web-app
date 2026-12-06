@@ -3,6 +3,9 @@
 /**
  * This web app starts here
  *
+ * SPDX-FileCopyrightText: 2026 Repair Café Web App Contributors
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ *
  * PHP version 8
  *
  * @author  Roy Vanegas <roy.vanegas@gmail.com>
