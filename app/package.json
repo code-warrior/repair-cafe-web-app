@@ -10,7 +10,7 @@
     "type": "git",
     "url": "git+https://github.com/code-warrior/repair-cafe-web-app.git"
   },
-  "license": "OSL-3.0",
+  "license": "AGPL-3.0-only",
   "author": "Roy Vanegas",
   "main": "gulpfile.js",
   "scripts": {
