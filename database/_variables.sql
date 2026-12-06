@@ -1,10 +1,5 @@
 -- Session variables
 
--- Database access levels
-SET @app_read="app_read";
-SET @app_write="app_write";
-SET @app_developer="app_developer";
-SET @none="none";
 
 -- Member/volunteer active status
 SET @status_active="active";
