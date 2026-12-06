@@ -3,6 +3,7 @@
 !.gitignore
 !mysql-commands.md
 !_variables.sql
+!_create-roles.sql
 
 # Entity Sets
 !_member.sql
