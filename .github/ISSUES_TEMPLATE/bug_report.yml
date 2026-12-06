@@ -1,0 +1,73 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in the Repair Café Web App
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please fill out the details below so we can reproduce and fix it quickly.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Give a clear, concise description of the bug.
+      placeholder: When submitting an item check-in form without an email address, a 500 error occurs...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can we trigger this behavior?
+      placeholder: |
+        1. Log in as a volunteer
+        2. Go to 'Event Check-In'
+        3. Leave the email field blank and click 'Submit'
+        4. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should have happened instead?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: role
+    attributes:
+      label: User Role Affected
+      description: Which role were you using when this occurred?
+      options:
+        - Public / Visitor (unauthenticated)
+        - Volunteer / Greeter
+        - Fixer
+        - Workshop Presenter
+        - Leader / Organizer
+        - Admin / All Roles
+    validations:
+      required: false
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment Details
+      description: Help us match your setup (especially helpful for self-hosters and local developers).
+      placeholder: |
+        - PHP version: (e.g., 8.3)
+        - MySQL / MariaDB version: (e.g., MySQL 8.0)
+        - Browser & OS: (e.g., Firefox on Ubuntu / Safari on iOS)
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error Messages or Screenshots
+      description: Paste any PHP error logs, SQL errors, or browser console output (please remove sensitive credentials).
+      render: text

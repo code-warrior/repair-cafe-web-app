@@ -1,0 +1,54 @@
+name: Feature Request
+description: Suggest an improvement or new feature for Repair Café events
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make Repair Café events run smoother for visitors, fixers, or organizers? Share it below!
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the workflow bottleneck or user need during a Repair Café session.
+      placeholder: Fixers currently can't tell which waiting items match their repair skills without walking back to the check-in desk...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How would you like this to work?
+      placeholder: Add a skill/category filter on the fixer queue dashboard (e.g., Electronics, Textiles, Small Appliances).
+    validations:
+      required: true
+
+  - type: dropdown
+    id: target_role
+    attributes:
+      label: Who benefits most from this?
+      options:
+        - Visitors / Attendees
+        - Volunteers / Greeters
+        - Fixers
+        - Workshop Presenters
+        - Leaders / Organizers
+        - Self-Hosters / Developers
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you tried any workarounds or seen how other Repair Cafés handle this?
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Implementation
+      options:
+        - label: I would like to submit a Pull Request for this feature (under AGPL-3.0 + DCO)
