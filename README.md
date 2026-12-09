@@ -34,7 +34,7 @@ PHP `8.2.35`, `8.3.36`, `8.4.27`, `8.5.12`, or above, because of the `php2shell`
 
 ### Development
 
-In addition to production-level requirements, the following is need for local development
+In addition to production-level requirements, the following is needed for local development
 
 * Node (`v24.12.0`)
 * Gulp (`v5.0.1`)
